@@ -1,0 +1,51 @@
+/* MUsafir CAfe design tokens */
+:root {
+  /* Colour — roasted, fire-lit, never pure black */
+  --c-roast: #140d09;      /* charcoal-espresso base */
+  --c-espresso: #23150e;   /* raised surfaces */
+  --c-bark: #3a251a;       /* borders, dividers */
+  --c-amber: #e8963a;      /* primary accent: fire light */
+  --c-gold: #cda85e;       /* brand mark, fine detail */
+  --c-ember: #a8401c;      /* hot accent, used sparingly */
+  --c-crema: #f1e4cc;      /* primary text */
+  --c-crema-dim: #bfae93;  /* secondary text */
+  --c-crema-faint: #8a7a64;
+
+  /* Type */
+  --f-display: 'Bodoni Moda', 'Didot', Georgia, serif;
+  --f-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Modular scale (perfect fourth, fluid) */
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-base: 1.0625rem;
+  --t-lg: clamp(1.25rem, 1.1rem + 0.5vw, 1.45rem);
+  --t-xl: clamp(1.7rem, 1.35rem + 1.3vw, 2.4rem);
+  --t-2xl: clamp(2.4rem, 1.7rem + 2.8vw, 4.2rem);
+  --t-3xl: clamp(3.2rem, 1.8rem + 6vw, 8.5rem);
+
+  /* Spacing (8pt base) */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4.5rem;
+  --s-7: clamp(5rem, 3rem + 7vw, 9rem);
+
+  --gutter: clamp(1.25rem, 0.5rem + 3.5vw, 4rem);
+  --max: 1320px;
+
+  /* Shape — round only things you hold (buttons, plates) */
+  --r-pill: 999px;
+  --r-plate: 50%;
+  --r-frame: 2px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --d-fast: 180ms;
+  --d-med: 420ms;
+
+  --nav-h: 76px;
+}

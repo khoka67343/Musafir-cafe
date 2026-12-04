@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a110c" />
+    <meta name="description" content="MUsafir CAfe — wood-fired pizza, slow coffee and a warm table for every traveller." />
+    <title>MUsafir CAfe</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..700&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Decide before first paint whether the intro will play, so the homepage never flashes.
+      try {
+        var seen = sessionStorage.getItem('musafir:intro-seen') === '1';
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!seen && !reduced) document.documentElement.classList.add('intro-pending');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
